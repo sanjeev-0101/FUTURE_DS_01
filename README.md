@@ -68,19 +68,11 @@ The dataset contains sales transaction records with attributes including:
 
 ### Business Overview
 
-*(Insert dashboard-overview.png here)*
+<img width="1406" height="791" alt="full_dashboard" src="https://github.com/user-attachments/assets/227311f2-3f2e-43be-bb11-9a200202f6c0" />
 
 ### Sales by Region
 
-*(Insert sales-by-region.png here)*
-
-### Sales Trend
-
-*(Insert sales-trend.png here)*
-
-### Category Performance
-
-*(Insert sales-by-category.png here)*
+<img width="1278" height="718" alt="westregion_filter" src="https://github.com/user-attachments/assets/7d9db817-8f1e-4394-b06e-2e422831383a" />
 
 ---
 
